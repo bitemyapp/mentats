@@ -37,3 +37,7 @@ Nockchain (https://github.com/zorp-corp/nockchain) is an example project we migh
 - General Nock VM improvements aligned with your interests.
 
 If Nockchain isn't your focus, we can identify other projects that match your goals—use this repo as a staging point for ideas and upcoming GitHub issues.
+
+## Want to work with me?
+
+My Telegram is `@bitemyapp`. We have a Telegram group for coordinating/helping each other.
