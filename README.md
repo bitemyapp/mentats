@@ -2,6 +2,10 @@
 
 This repo collects notes for Rust-focused mentorship and project collaboration. I (Chris) provide pairing or async guidance while mentees drive the work, mostly on open-source initiatives under permissive licenses.
 
+*THIS IS NOT AN OPEN INVITATION OF TUTORING/ASSISTANCE TO ANYONE WORKING ON ANYTHING*
+
+I work _a lot_ and I have several young children, my time is very limited so you _must_ be working on something interesting or useful to me in order for me to spend time assisting you.
+
 ## Working Together
 
 - Reach out before claiming a project so we can sync on goals and time commitments; if interest grows, expect shared office hours alongside 1:1 sessions.
